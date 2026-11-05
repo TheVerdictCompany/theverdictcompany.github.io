@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Edelstein-Rechner für World of Gems: Kosten und Nutzen jedes Edelsteins von Vorkommen über Fördertechnik und Produktion bis zum Markt.">
+  <meta name="theme-color" content="#111411">
+  <title>Edelstein-Rechner – World of Gems</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="wiki.css">
+  <link rel="stylesheet" href="rechner.css">
+</head>
+<body class="wiki-page">
+<header class="header wrap"><a class="brand" href="index.html" aria-label="The Verdict Company – Startseite"><span class="monogram">V<span>.</span></span><span>THE VERDICT<br><b>COMPANY</b></span></a><nav class="main-nav" aria-label="Hauptnavigation"><a href="index.html">Start</a><a href="worldofgems.html" aria-current="true">World of Gems</a><a href="kloetzchentraum.html">Klötzchentraum</a><a href="verdict.html">Verdict</a><a href="glueckauf.html">Glückauf</a></nav></header>
+<div class="sub-nav"><div class="wrap"><strong>World of Gems</strong><nav aria-label="World of Gems"><a href="worldofgems.html">Übersicht</a><a href="worldofgems-wiki.html">Wiki</a><a href="worldofgems-rechner.html" aria-current="page">Edelstein-Rechner</a></nav><div class="sub-rechts"><a class="sub-ext" href="https://play.google.com/store/apps/details?id=com.theverdictcompany.worldofgems" target="_blank" rel="noopener noreferrer">Google Play ↗</a><a class="sub-ext" href="https://discord.gg/S84fQwp5cM" target="_blank" rel="noopener noreferrer">Discord ↗</a></div></div></div><!--/sub-nav-->
+<main class="wrap wr">
+  <div class="wr-kopf">
+    <p class="eyebrow">WORLD OF GEMS · KOSTEN UND NUTZEN</p>
+    <h1>Edelstein-Rechner</h1>
+    <p>Trag deine Stufen ein und vergleiche alle Steine. Tippe dann auf einen Stein, um die ganze Rechnung zu sehen: Vorkommen, Fördertechnik, Produktion und Markt.</p>
+    <p class="wr-fein">Stand: <span id="wrStand">–</span>. Deine Eingaben bleiben auf deinem Gerät und werden nicht gespeichert.</p>
+  </div>
+
+  <section class="wr-box" aria-labelledby="wrH1" data-wr>
+    <h2 id="wrH1"><span>1</span> Deine Werte</h2>
+    <div class="wr-felder">
+      <fieldset><legend>Minen und Fördertechnik</legend>
+        <label>Minen insgesamt<input id="wrMinen" type="number" min="0" max="50" value="12" inputmode="numeric"></label>
+        <label>Minen je Seltenheit<input id="wrMinenRar" type="number" min="1" max="50" value="3" inputmode="numeric"></label>
+        <label>Technik Häufig<input id="wrT_common" type="number" min="0" max="15" value="3" inputmode="numeric"></label>
+        <label>Technik Ungewöhnlich<input id="wrT_uncommon" type="number" min="0" max="15" value="3" inputmode="numeric"></label>
+        <label>Technik Selten<input id="wrT_rare" type="number" min="0" max="15" value="3" inputmode="numeric"></label>
+        <label>Technik Episch<input id="wrT_epic" type="number" min="0" max="15" value="3" inputmode="numeric"></label>
+        <label>Technik Legendär<input id="wrT_legendary" type="number" min="0" max="15" value="3" inputmode="numeric"></label>
+      </fieldset>
+      <fieldset><legend>Fabriken</legend>
+        <label>Schleiferei<input id="wrL_schleiferei" type="number" min="0" max="15" value="5" inputmode="numeric"></label>
+        <label>Zertifizierungs-Labor<input id="wrL_zertlabor" type="number" min="0" max="15" value="5" inputmode="numeric"></label>
+        <label>Schmuckwerkstatt<input id="wrL_schmuckwerkstatt" type="number" min="0" max="15" value="5" inputmode="numeric"></label>
+        <label>Fabrik-Tempo-Bonus in %<input id="wrFabrikBonus" type="number" min="0" max="60" value="0" inputmode="numeric"></label>
+        <label>Unterhalts-Rabatt in %<input id="wrUnterhaltBonus" type="number" min="0" max="60" value="0" inputmode="numeric"></label>
+      </fieldset>
+      <fieldset><legend>Wartung und Vorkommen</legend>
+        <label>Wartung alle<select id="wrWartung"><option value="6">6 Stunden</option><option value="12">12 Stunden</option><option value="24" selected>24 Stunden</option><option value="36">36 Stunden</option><option value="48">48 Stunden</option></select></label>
+        <label>Art der Wartung<select id="wrWartungArt"><option value="vor">Vor Ort, kostenlos</option><option value="fern">Aus der Ferne, kostet Geld</option></select></label>
+        <label>Größe des Vorkommens<select id="wrReich"><option value="0.6">Niedrig</option><option value="0.8">Wenig</option><option value="1" selected>Normal</option><option value="1.2">Reichhaltig</option><option value="1.4">Ergiebig</option></select></label>
+      </fieldset>
+      <fieldset><legend>Markt und Schmuck</legend>
+        <label class="wr-regler">Marktkurs <output id="wrKursWert">100 %</output><input id="wrKurs" type="range" min="45" max="195" step="5" value="100"></label>
+        <label class="wr-regler">Sättigung <output id="wrSatWert">0 %</output><input id="wrSat" type="range" min="0" max="400" step="10" value="0"></label>
+        <label>Spieler am Markt heute<input id="wrSpieler" type="number" min="4" max="5000" value="42" inputmode="numeric"></label>
+        <label>Metall für Schmuck<select id="wrMetall"><option value="best">Bestes je Stein</option><option value="silber">Silber</option><option value="gold">Gold</option><option value="platin">Platin</option></select></label>
+      </fieldset>
+    </div>
+    <p class="wr-fein">Kurs und Sättigung zeigt dir der Markt im Spiel. Bei Sättigung bis 50 % gilt der volle Kurs, danach sinkt der Preis.</p>
+  </section>
+
+  <section class="wr-box" aria-labelledby="wrH2">
+    <h2 id="wrH2"><span>2</span> Alle Steine im Vergleich</h2>
+    <div class="wr-leiste" data-wr>
+      <label>Sortieren nach<select id="wrSort"><option value="werk">Gewinn je Werkstatt-Stunde</option><option value="mine">Gewinn je Mine und Tag</option><option value="stein">Gewinn je Stein</option><option value="anteil">Häufigkeit</option><option value="name">Name</option></select></label>
+      <label class="wr-check"><input id="wrKommend" type="checkbox"> Kommende Steine zeigen</label>
+    </div>
+    <div class="table-scroll" tabindex="0" aria-label="Vergleich aller Edelsteine">
+      <table class="wr-tab">
+        <thead><tr><th scope="col">Stein</th><th scope="col">Anteil Vorkommen</th><th scope="col">Förderung je Stunde</th><th scope="col">Kosten je Rohstein</th><th scope="col">Mine: Gewinn je Tag<small>bei Rohverkauf</small></th><th scope="col">Beste Verkaufsstufe</th><th scope="col">Schmuck: Gewinn je Stunde</th><th scope="col">Zum vollen Preis<small>auf einmal</small></th></tr></thead>
+        <tbody id="wrVergleich"></tbody>
+      </table>
+    </div>
+    <p class="wr-fein"><b>Wichtig:</b> Eine hohe Zahl heißt nicht „alle sollten das machen“. Verkaufen viele denselben Stein, sinkt dort der Preis. Achte deshalb auf die letzte Spalte.</p>
+  </section>
+
+  <section class="wr-box" id="wrDetail" aria-labelledby="wrDetailName">
+    <h2><span>3</span> Die Rechnung für <span class="wr-name" id="wrDetailName">–</span></h2>
+    <div class="wr-karten">
+      <article><h3>Vorkommen</h3><div id="wrVorkommen"></div></article>
+      <article><h3>Fördertechnik</h3><div id="wrFoerder"></div></article>
+      <article class="wr-breit"><h3>Produktion</h3><p class="wr-fein">Der Mehrwert zeigt, was ein Schritt gegenüber dem Verkauf in der Stufe davor bringt. Gewinn pro Stunde zählt alle Plätze der Fabrik.</p><div id="wrProduktion"></div></article>
+      <article class="wr-breit" data-wr><h3>Markt</h3><label class="wr-menge">Verkaufsmenge auf einmal<input id="wrMenge" type="number" min="1" max="100000" value="100" inputmode="numeric"></label><div id="wrMarkt"></div></article>
+    </div>
+  </section>
+
+  <section class="wr-box" aria-labelledby="wrH4">
+    <h2 id="wrH4">So rechnet der Rechner</h2>
+    <details><summary>Was eingerechnet ist</summary>
+      <ul>
+        <li><b>Mine:</b> Baukosten, Unterhalt, gewählte Wartung und Förderung bis das Vorkommen leer ist oder die Pacht nach 3 Tagen endet.</li>
+        <li><b>Produktion:</b> Pro Stück fallen 18 % des aktuellen Warenwerts an. Seltene Steine brauchen länger.</li>
+        <li><b>Schmuck:</b> Barren sind zum Grundpreis gerechnet, auch wenn du sie selbst herstellst. So lässt sich sehen, was sie sonst am Markt wert wären.</li>
+        <li><b>Markt:</b> Die Formel für Kurs und Sättigung aus dem Spiel, bei mittlerer Nachfrage.</li>
+      </ul>
+    </details>
+    <details><summary>Was nicht eingerechnet ist</summary>
+      <ul>
+        <li>Scan-Kosten, Wege und deine Spielzeit</li>
+        <li>Aufträge, Verkäufe an andere Spieler und Event-Preise wie beim Juwelier Adler</li>
+        <li>Auto-Verkauf: Er verkauft zu 50 % des Marktwerts.</li>
+        <li>Marktnachrichten und schwankende Nachfrage über den Tag</li>
+        <li>Nebenprodukte wie Verschnitt und Schrott, die Verlängerung der Pacht per Werbung und Doppel-Ausbeute</li>
+        <li>Wie schnell du an Metall kommst. Platin ist beim Gewinn oft vorn, das Erz gibt es aber nur begrenzt.</li>
+      </ul>
+    </details>
+    <p class="wr-fein">Alle Angaben sind Richtwerte für den genannten Stand, im Spiel gilt immer der dort angezeigte Preis.</p>
+  </section>
+</main>
+<footer class="wrap site-footer"><a class="brand" href="index.html" aria-label="The Verdict Company – Startseite"><span class="monogram">V<span>.</span></span><span>THE VERDICT<br><b>COMPANY</b></span></a><nav class="foot-spiele" aria-label="Spiele"><a href="worldofgems.html">World of Gems</a><a href="kloetzchentraum.html">Klötzchentraum</a><a href="verdict.html">Verdict</a><a href="glueckauf.html">Glückauf</a></nav><div class="legal"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div></footer>
+<script src="assets/wog-rechner-daten.js"></script>
+<script src="assets/wog-rechner.js"></script>
+</body>
+</html>
