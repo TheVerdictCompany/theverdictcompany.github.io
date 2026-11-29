@@ -4,26 +4,32 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Glückauf! (Arbeitstitel): ein Lebens- und Aufbauspiel im Pixelstil für PC. In Entwicklung.">
-  <meta name="theme-color" content="#111411">
+  <meta name="theme-color" content="#0b0d0c">
+  <meta property="og:title" content="Glückauf! – eine alte Grube, ein Neuanfang">
+  <meta property="og:image" content="https://theverdictcompany.github.io/assets/glueckauf.webp">
   <title>Glückauf! – The Verdict Company</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
-<body>
-<header class="header wrap"><a class="brand" href="index.html" aria-label="The Verdict Company – Startseite"><span class="monogram">V<span>.</span></span><span>THE VERDICT<br><b>COMPANY</b></span></a><nav class="main-nav" aria-label="Hauptnavigation"><a href="index.html">Start</a><a href="worldofgems.html">World of Gems</a><a href="kloetzchentraum.html">Klötzchentraum</a><a href="verdict.html">Verdict</a><a href="glueckauf.html" aria-current="page">Glückauf</a></nav></header>
+<body data-spiel="glueck">
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html" aria-label="The Verdict Company – Startseite"><span class="monogram" aria-hidden="true">V<span>.</span></span><span aria-hidden="true">THE VERDICT<br><b>COMPANY</b></span></a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="hauptmenue"><span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menü</span></button><nav class="main-nav" id="hauptmenue" aria-label="Hauptnavigation"><a href="index.html"><span>Start</span></a><a href="worldofgems.html"><span>World of Gems</span><small>Android · Live</small></a><a href="gemheart.html"><span>Gemheart Guardians</span><small>Neu · bald</small></a><a href="kloetzchentraum.html"><span>Klötzchentraum</span><small>Android · Early Access</small></a><a href="glueckauf.html" aria-current="page"><span>Glückauf</span><small>In Entwicklung</small></a><a href="verdict.html"><span>Verdict</span><small>Projekt ruht</small></a></nav></div></header>
 <div class="sub-nav"><div class="wrap"><strong>Glückauf</strong><nav aria-label="Glückauf"><a href="glueckauf.html" aria-current="page">Übersicht</a><a href="glueckauf-wiki.html">Wiki</a></nav><div class="sub-rechts"><span class="sub-status">In Entwicklung</span></div></div></div><!--/sub-nav-->
-<main class="wrap gp">
-  <section class="gp-hero">
-    <div>
+<main id="main" class="gp">
+  <section class="gp-hero" style="--bild:url('assets/glueckauf.webp')">
+    <div class="wrap gp-hero-in">
+      <div>
       <p class="gp-status">IN ENTWICKLUNG · ARBEITSTITEL</p>
       <h1>Eine alte Grube.<br><em>Ein Neuanfang.</em></h1>
       <p>Ein Lebens- und Aufbauspiel im Pixelstil: Übernimm einen verwilderten Hof mit aufgegebener Grube, veredle deine Funde und eröffne deinen eigenen Schmuckladen. Mit dir erwacht das Bergmannsdorf zu neuem Leben.</p>
       <div class="gp-aktionen"><a class="button" href="glueckauf-wiki.html">Zum Wiki <span aria-hidden="true">→</span></a></div>
       <p class="gp-hinweis">Geplant für PC. Arbeitstitel und Spielinhalte können sich noch ändern.</p>
     </div>
-    <figure><img src="assets/glueckauf.webp" width="1400" height="933" alt="Konzeptillustration: bewaldetes Silberbachtal mit Bach, Werkstatt und alter Grube"><figcaption class="gp-hinweis">Konzeptillustration, kein Bild aus dem Spiel</figcaption></figure>
+      <figure class="gp-visual"><img src="assets/glueckauf.webp" width="1400" height="933" alt="Konzeptillustration: bewaldetes Silberbachtal mit Bach, Werkstatt und alter Grube" fetchpriority="high"><figcaption>Konzeptillustration, kein Bild aus dem Spiel</figcaption></figure>
+    </div>
   </section>
-  <section class="gp-block"><h2>Geplante Inhalte</h2>
+  <section class="gp-block wrap"><h2>Geplante Inhalte</h2>
     <div class="gp-karten">
       <article><h3>Deine Grube</h3><p>Die Grube „Neue Hoffnung“ gehört dir und wächst sichtbar mit deinem Ausbau.</p></article>
       <article><h3>Vom Stein zum Ring</h3><p>Aus rohen Funden entsteht in Handarbeit fertiger Schmuck.</p></article>
@@ -34,6 +40,7 @@
     </div>
   </section>
 </main>
-<footer class="wrap site-footer"><a class="brand" href="index.html" aria-label="The Verdict Company – Startseite"><span class="monogram">V<span>.</span></span><span>THE VERDICT<br><b>COMPANY</b></span></a><nav class="foot-spiele" aria-label="Spiele"><a href="worldofgems.html">World of Gems</a><a href="kloetzchentraum.html">Klötzchentraum</a><a href="verdict.html">Verdict</a><a href="glueckauf.html">Glückauf</a></nav><div class="legal"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div></footer>
+<footer class="site-footer"><div class="wrap footer-inner"><div class="footer-brand"><a class="brand" href="index.html" aria-label="The Verdict Company – Startseite"><span class="monogram" aria-hidden="true">V<span>.</span></span><span aria-hidden="true">THE VERDICT<br><b>COMPANY</b></span></a><p>Unabhängige Spiele. Eigene Welten.</p></div><nav aria-label="Spiele"><p class="foot-titel">SPIELE</p><a href="worldofgems.html">World of Gems</a><a href="gemheart.html">Gemheart Guardians</a><a href="kloetzchentraum.html">Klötzchentraum</a><a href="glueckauf.html">Glückauf</a><a href="verdict.html">Verdict</a></nav><nav aria-label="Hilfe für Spieler"><p class="foot-titel">HILFE</p><a href="worldofgems-wiki.html">World of Gems Wiki</a><a href="worldofgems-rechner.html">Edelstein-Rechner</a><a href="kloetzchentraum-wiki.html">Klötzchentraum Wiki</a><a href="https://discord.gg/S84fQwp5cM" target="_blank" rel="noopener noreferrer">Discord ↗</a></nav><div class="legal"><p class="foot-titel">RECHTLICHES</p><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="mailto:TheVerdictCompany@gmail.com">Kontakt ✉</a></div></div><div class="wrap footer-base"><p>© 2026 The Verdict Company</p><p>Ohne Cookies, ohne Tracking.</p></div></footer>
+<script src="site.js" defer></script>
 </body>
 </html>

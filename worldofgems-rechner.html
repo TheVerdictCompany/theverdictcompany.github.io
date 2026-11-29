@@ -8,13 +8,15 @@
   <title>Edelstein-Rechner – World of Gems</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js")</script>
   <link rel="stylesheet" href="wiki.css">
   <link rel="stylesheet" href="rechner.css">
 </head>
-<body class="wiki-page">
-<header class="header wrap"><a class="brand" href="index.html" aria-label="The Verdict Company – Startseite"><span class="monogram">V<span>.</span></span><span>THE VERDICT<br><b>COMPANY</b></span></a><nav class="main-nav" aria-label="Hauptnavigation"><a href="index.html">Start</a><a href="worldofgems.html" aria-current="true">World of Gems</a><a href="kloetzchentraum.html">Klötzchentraum</a><a href="verdict.html">Verdict</a><a href="glueckauf.html">Glückauf</a></nav></header>
+<body class="wiki-page" data-spiel="wog">
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html" aria-label="The Verdict Company – Startseite"><span class="monogram" aria-hidden="true">V<span>.</span></span><span aria-hidden="true">THE VERDICT<br><b>COMPANY</b></span></a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="hauptmenue"><span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menü</span></button><nav class="main-nav" id="hauptmenue" aria-label="Hauptnavigation"><a href="index.html"><span>Start</span></a><a href="worldofgems.html" aria-current="true"><span>World of Gems</span><small>Android · Live</small></a><a href="gemheart.html"><span>Gemheart Guardians</span><small>Neu · bald</small></a><a href="kloetzchentraum.html"><span>Klötzchentraum</span><small>Android · Early Access</small></a><a href="glueckauf.html"><span>Glückauf</span><small>In Entwicklung</small></a><a href="verdict.html"><span>Verdict</span><small>Projekt ruht</small></a></nav></div></header>
 <div class="sub-nav"><div class="wrap"><strong>World of Gems</strong><nav aria-label="World of Gems"><a href="worldofgems.html">Übersicht</a><a href="worldofgems-wiki.html">Wiki</a><a href="worldofgems-rechner.html" aria-current="page">Edelstein-Rechner</a></nav><div class="sub-rechts"><a class="sub-ext" href="https://play.google.com/store/apps/details?id=com.theverdictcompany.worldofgems" target="_blank" rel="noopener noreferrer">Google Play ↗</a><a class="sub-ext" href="https://discord.gg/S84fQwp5cM" target="_blank" rel="noopener noreferrer">Discord ↗</a></div></div></div><!--/sub-nav-->
-<main class="wrap wr">
+<main id="main" class="wrap wr">
   <div class="wr-kopf">
     <p class="eyebrow">WORLD OF GEMS · KOSTEN UND NUTZEN</p>
     <h1>Edelstein-Rechner</h1>
@@ -104,8 +106,9 @@
     <p class="wr-fein">Alle Angaben sind Richtwerte für den genannten Stand, im Spiel gilt immer der dort angezeigte Preis.</p>
   </section>
 </main>
-<footer class="wrap site-footer"><a class="brand" href="index.html" aria-label="The Verdict Company – Startseite"><span class="monogram">V<span>.</span></span><span>THE VERDICT<br><b>COMPANY</b></span></a><nav class="foot-spiele" aria-label="Spiele"><a href="worldofgems.html">World of Gems</a><a href="kloetzchentraum.html">Klötzchentraum</a><a href="verdict.html">Verdict</a><a href="glueckauf.html">Glückauf</a></nav><div class="legal"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div></footer>
+<footer class="site-footer"><div class="wrap footer-inner"><div class="footer-brand"><a class="brand" href="index.html" aria-label="The Verdict Company – Startseite"><span class="monogram" aria-hidden="true">V<span>.</span></span><span aria-hidden="true">THE VERDICT<br><b>COMPANY</b></span></a><p>Unabhängige Spiele. Eigene Welten.</p></div><nav aria-label="Spiele"><p class="foot-titel">SPIELE</p><a href="worldofgems.html">World of Gems</a><a href="gemheart.html">Gemheart Guardians</a><a href="kloetzchentraum.html">Klötzchentraum</a><a href="glueckauf.html">Glückauf</a><a href="verdict.html">Verdict</a></nav><nav aria-label="Hilfe für Spieler"><p class="foot-titel">HILFE</p><a href="worldofgems-wiki.html">World of Gems Wiki</a><a href="worldofgems-rechner.html">Edelstein-Rechner</a><a href="kloetzchentraum-wiki.html">Klötzchentraum Wiki</a><a href="https://discord.gg/S84fQwp5cM" target="_blank" rel="noopener noreferrer">Discord ↗</a></nav><div class="legal"><p class="foot-titel">RECHTLICHES</p><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="mailto:TheVerdictCompany@gmail.com">Kontakt ✉</a></div></div><div class="wrap footer-base"><p>© 2026 The Verdict Company</p><p>Ohne Cookies, ohne Tracking.</p></div></footer>
 <script src="assets/wog-rechner-daten.js"></script>
 <script src="assets/wog-rechner.js"></script>
+<script src="site.js" defer></script>
 </body>
 </html>

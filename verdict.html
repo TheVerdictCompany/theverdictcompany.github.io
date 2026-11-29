@@ -4,26 +4,32 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Verdict: ein narratives Richter-Spiel für Mobilgeräte. Das Projekt ruht zurzeit.">
-  <meta name="theme-color" content="#111411">
+  <meta name="theme-color" content="#0b0d0c">
+  <meta property="og:title" content="Verdict – ein Urteil endet, seine Folgen bleiben">
+  <meta property="og:image" content="https://theverdictcompany.github.io/assets/verdict.webp">
   <title>Verdict – The Verdict Company</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
-<body>
-<header class="header wrap"><a class="brand" href="index.html" aria-label="The Verdict Company – Startseite"><span class="monogram">V<span>.</span></span><span>THE VERDICT<br><b>COMPANY</b></span></a><nav class="main-nav" aria-label="Hauptnavigation"><a href="index.html">Start</a><a href="worldofgems.html">World of Gems</a><a href="kloetzchentraum.html">Klötzchentraum</a><a href="verdict.html" aria-current="page">Verdict</a><a href="glueckauf.html">Glückauf</a></nav></header>
+<body data-spiel="verdict">
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html" aria-label="The Verdict Company – Startseite"><span class="monogram" aria-hidden="true">V<span>.</span></span><span aria-hidden="true">THE VERDICT<br><b>COMPANY</b></span></a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="hauptmenue"><span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menü</span></button><nav class="main-nav" id="hauptmenue" aria-label="Hauptnavigation"><a href="index.html"><span>Start</span></a><a href="worldofgems.html"><span>World of Gems</span><small>Android · Live</small></a><a href="gemheart.html"><span>Gemheart Guardians</span><small>Neu · bald</small></a><a href="kloetzchentraum.html"><span>Klötzchentraum</span><small>Android · Early Access</small></a><a href="glueckauf.html"><span>Glückauf</span><small>In Entwicklung</small></a><a href="verdict.html" aria-current="page"><span>Verdict</span><small>Projekt ruht</small></a></nav></div></header>
 <div class="sub-nav"><div class="wrap"><strong>Verdict</strong><nav aria-label="Verdict"><a href="verdict.html" aria-current="page">Übersicht</a><a href="verdict-wiki.html">Wiki</a></nav><div class="sub-rechts"><span class="sub-status">Projekt ruht</span></div></div></div><!--/sub-nav-->
-<main class="wrap gp">
-  <section class="gp-hero">
-    <div>
+<main id="main" class="gp">
+  <section class="gp-hero" style="--bild:url('assets/verdict.webp')">
+    <div class="wrap gp-hero-in">
+      <div>
       <p class="gp-status">PROJEKT RUHT · NOCH NICHT SPIELBAR</p>
       <h1>Ein Urteil endet.<br><em>Seine Folgen bleiben.</em></h1>
       <p>Als Richter in Aldergrund entscheidest du über die Schicksale der Menschen. Doch kein Fall endet einfach mit deinem Urteil.</p>
       <p>Figuren erinnern sich. Beziehungen verändern sich. Tage später kehren die Folgen deiner Entscheidungen zurück.</p>
       <div class="gp-aktionen"><a class="button" href="verdict-wiki.html">Zum Wiki <span aria-hidden="true">→</span></a></div>
     </div>
-    <img src="assets/verdict.webp" width="1024" height="1536" alt="Eine Figur aus Verdict – hinter jedem Fall steht ein Mensch" style="max-height:560px;object-fit:cover;object-position:center 24%">
+      <figure class="gp-visual hoch"><img src="assets/verdict.webp" width="1024" height="1536" alt="Eine Figur aus Verdict – hinter jedem Fall steht ein Mensch" fetchpriority="high"></figure>
+    </div>
   </section>
-  <section class="gp-block"><h2>Auf einen Blick</h2>
+  <section class="gp-block wrap"><h2>Auf einen Blick</h2>
     <dl class="gp-fakten">
       <div><dt>Art</dt><dd>Erzählspiel mit Entscheidungen</dd></div>
       <div><dt>Plattform</dt><dd>Mobilgeräte</dd></div>
@@ -31,7 +37,7 @@
       <div><dt>Status</dt><dd>Das Projekt ruht zurzeit</dd></div>
     </dl>
   </section>
-  <section class="gp-block"><h2>Worum es geht</h2>
+  <section class="gp-block wrap"><h2>Worum es geht</h2>
     <div class="gp-karten">
       <article><h3>Fälle und Urteile</h3><p>Du hörst Zeugen, wägst ab und sprichst dein Urteil. Hinter jedem Fall steht ein Mensch.</p></article>
       <article><h3>Die Stadt erinnert sich</h3><p>Deine Entscheidungen verschwinden nicht. Tage später kommen ihre Folgen zu dir zurück.</p></article>
@@ -39,6 +45,7 @@
     </div>
   </section>
 </main>
-<footer class="wrap site-footer"><a class="brand" href="index.html" aria-label="The Verdict Company – Startseite"><span class="monogram">V<span>.</span></span><span>THE VERDICT<br><b>COMPANY</b></span></a><nav class="foot-spiele" aria-label="Spiele"><a href="worldofgems.html">World of Gems</a><a href="kloetzchentraum.html">Klötzchentraum</a><a href="verdict.html">Verdict</a><a href="glueckauf.html">Glückauf</a></nav><div class="legal"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div></footer>
+<footer class="site-footer"><div class="wrap footer-inner"><div class="footer-brand"><a class="brand" href="index.html" aria-label="The Verdict Company – Startseite"><span class="monogram" aria-hidden="true">V<span>.</span></span><span aria-hidden="true">THE VERDICT<br><b>COMPANY</b></span></a><p>Unabhängige Spiele. Eigene Welten.</p></div><nav aria-label="Spiele"><p class="foot-titel">SPIELE</p><a href="worldofgems.html">World of Gems</a><a href="gemheart.html">Gemheart Guardians</a><a href="kloetzchentraum.html">Klötzchentraum</a><a href="glueckauf.html">Glückauf</a><a href="verdict.html">Verdict</a></nav><nav aria-label="Hilfe für Spieler"><p class="foot-titel">HILFE</p><a href="worldofgems-wiki.html">World of Gems Wiki</a><a href="worldofgems-rechner.html">Edelstein-Rechner</a><a href="kloetzchentraum-wiki.html">Klötzchentraum Wiki</a><a href="https://discord.gg/S84fQwp5cM" target="_blank" rel="noopener noreferrer">Discord ↗</a></nav><div class="legal"><p class="foot-titel">RECHTLICHES</p><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="mailto:TheVerdictCompany@gmail.com">Kontakt ✉</a></div></div><div class="wrap footer-base"><p>© 2026 The Verdict Company</p><p>Ohne Cookies, ohne Tracking.</p></div></footer>
+<script src="site.js" defer></script>
 </body>
 </html>

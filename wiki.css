@@ -1,48 +1,123 @@
-.wiki-heading{padding:55px 0 40px;display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:60px;border-bottom:1px solid var(--line)}.wiki-heading h1{font-size:clamp(42px,4.5vw,64px)}.wiki-heading>div>p:not(.eyebrow){color:var(--muted);max-width:580px;margin:22px 0}.wiki-heading img{height:auto;object-fit:contain;border:1px solid var(--line);border-radius:4px}.wiki-meta{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:13px;color:var(--muted)}.wiki-layout{display:grid;grid-template-columns:270px minmax(0,1fr);gap:65px;padding:42px 0 75px}.wiki-sidebar{position:sticky;top:20px;align-self:start;max-height:calc(100vh - 40px);overflow:auto;padding-right:12px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}.wiki-sidebar .eyebrow{font-size:12px;margin-bottom:16px}.wiki-sidebar nav{display:flex;flex-direction:column;gap:0}.wiki-sidebar nav a{display:flex;gap:12px;padding:8px 2px;color:var(--muted);font-size:14px;line-height:1.45;border-bottom:1px solid #ffffff08}.wiki-sidebar nav a span{font:12px/1.8 monospace;color:#84916f;min-width:22px}.wiki-sidebar nav a:hover{color:var(--accent);background:#d6ef8808}.wiki-home{padding-top:22px;font-size:13px}.wiki-article{min-width:0;max-width:900px}.wiki-note,.tip{border-left:3px solid var(--accent);background:#1b2417;padding:18px 22px;color:#dce5d3;font-size:15px;line-height:1.7}.wiki-note{margin-bottom:40px}.wiki-section{scroll-margin-top:28px;padding:0 0 46px;margin:0 0 46px;border-bottom:1px solid var(--line)}.wiki-section:target h2{color:var(--accent)}.chapter{font:12px/1.5 monospace;letter-spacing:.1em;color:var(--accent);margin:0 0 12px}.wiki-section h2{font-size:clamp(27px,2.5vw,36px);font-weight:500;line-height:1.2;letter-spacing:-.035em;margin:0 0 24px}.wiki-section h3{font-size:21px;font-weight:550;margin:30px 0 12px;line-height:1.35}.wiki-section p,.wiki-section li{color:var(--muted)}.wiki-section strong{color:var(--text);font-weight:600}.wiki-section p{margin:16px 0;line-height:1.8}.wiki-section a:not(.back-index){color:var(--accent);text-decoration:underline;text-underline-offset:3px}.wiki-section ul,.wiki-section ol{padding-left:23px}.wiki-section li{padding-left:6px;margin:12px 0}.wiki-section .steps li{margin:19px 0}.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:4px;margin:24px 0}.table-scroll:focus-visible{outline:2px solid var(--accent);outline-offset:4px}table{width:100%;border-collapse:collapse;font-size:14px;text-align:left;line-height:1.6}th{background:#252d21;color:var(--accent);font-weight:550}th,td{padding:13px 16px;vertical-align:top;border-bottom:1px solid var(--line)}td{color:var(--muted)}td:first-child{color:var(--text)}tbody tr:last-child td{border-bottom:0}tbody tr:nth-child(even){background:#ffffff03}.production-flow{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0!important}.production-flow li{padding:9px 12px!important;margin:0;background:#252d21;color:var(--accent);font-size:14px;border:1px solid var(--line)}.back-index{display:inline-block;font-size:13px;color:var(--muted);margin-top:20px}.back-index:hover{color:var(--accent)}details{border-bottom:1px solid var(--line);padding:18px 0}summary{cursor:pointer;font-size:17px;font-weight:500;color:var(--text);padding-right:10px}summary:hover{color:var(--accent)}summary:focus-visible{outline:2px solid var(--accent);outline-offset:6px}details p{padding-left:20px}.wiki-page footer{margin-top:0}@media(max-width:1050px){.wiki-layout{grid-template-columns:230px minmax(0,1fr);gap:30px}.wiki-heading{gap:30px}th,td{padding:11px}}@media(max-width:760px){.wiki-heading{grid-template-columns:1fr;gap:25px;padding-top:35px}.wiki-heading img{max-width:540px}.wiki-layout{grid-template-columns:1fr;padding-top:28px;gap:34px}.wiki-sidebar{position:static;max-height:none;padding:0;overflow:visible;border-bottom:1px solid var(--line);padding-bottom:25px}.wiki-sidebar nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 18px}.wiki-sidebar nav a{font-size:14px}.wiki-sidebar nav a span{display:none}.wiki-section{padding-bottom:30px;margin-bottom:32px}.wiki-section h2{font-size:29px}.table-scroll{max-width:100%}table{min-width:440px}.wiki-heading .eyebrow{font-size:11px}.wiki-note,.tip{padding:16px}.wiki-meta{font-size:12px;gap:8px 15px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Wikis (World of Gems, Klötzchentraum, Verdict, Glückauf) – Redesign 29.11.2026. Farben kommen aus style.css (data-spiel). */
+.wiki-heading{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;padding:clamp(36px,5vw,60px) 0 clamp(30px,4vw,44px);border-bottom:1px solid var(--line)}
+.wiki-heading h1{font-size:clamp(38px,4.6vw,64px)}
+.wiki-heading>div>p:not(.eyebrow){max-width:580px;margin:20px 0;font-size:17px;color:var(--muted)}
+.wiki-heading>img,.wiki-heading figure img{height:auto;object-fit:contain;border:1px solid var(--line-2);border-radius:var(--radius);box-shadow:0 40px 80px -50px #000}
+.wiki-meta{display:flex;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--muted)}
+.wiki-meta span{padding:4px 12px;border:1px solid var(--line);border-radius:var(--pill);background:#ffffff06}
+.wiki-layout{display:grid;grid-template-columns:270px minmax(0,1fr);gap:clamp(30px,5vw,64px);padding:40px 0 80px}
+.wiki-sidebar{position:sticky;top:76px;align-self:start;max-height:calc(100vh - 92px);overflow:auto;padding:4px 12px 4px 2px;scrollbar-width:thin;scrollbar-color:var(--line-2) transparent}
+.wiki-sidebar .eyebrow{margin-bottom:14px;font-size:12px}
+.wiki-sidebar nav{display:flex;flex-direction:column;gap:1px}
+.wiki-sidebar nav a{display:flex;gap:12px;padding:7px 10px;border-radius:9px;color:var(--muted);font-size:14px;line-height:1.45;transition:color .15s,background .15s}
+.wiki-sidebar nav a span{min-width:22px;font:12px/1.8 var(--mono);color:var(--dim)}
+.wiki-sidebar nav a:hover{color:var(--text);background:#ffffff0a}
+.wiki-home{padding-top:20px;font-size:14px}
+.wiki-article{min-width:0;max-width:900px}
+.wiki-note,.tip{padding:18px 22px;border:1px solid color-mix(in srgb,var(--accent) 22%,transparent);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;background:color-mix(in srgb,var(--accent) 7%,var(--surface));color:#dfe5d9;font-size:15px;line-height:1.7}
+.wiki-note{margin-bottom:40px}
+.wiki-section{scroll-margin-top:84px;margin:0 0 48px;padding:0 0 48px;border-bottom:1px solid var(--line)}
+.wiki-section:target h2{color:var(--accent)}
+.chapter{margin:0 0 12px;font:12px/1.5 var(--mono);letter-spacing:.1em;color:var(--accent)}
+.wiki-section h2{margin:0 0 24px;font-size:clamp(28px,2.6vw,38px);line-height:1.18;letter-spacing:-.03em}
+.wiki-section h3{margin:32px 0 12px;font-size:21px;line-height:1.35;letter-spacing:-.01em}
+.wiki-section p,.wiki-section li{color:var(--muted)}
+.wiki-section strong{font-weight:650;color:var(--text)}
+.wiki-section p{margin:16px 0;line-height:1.8}
+.wiki-section a:not(.back-index){color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.wiki-section ul,.wiki-section ol{padding-left:23px}
+.wiki-section li{margin:10px 0;padding-left:6px;line-height:1.7}
+.wiki-section li::marker{color:var(--accent)}
+.wiki-section .steps li{margin:18px 0}
+.table-scroll{overflow-x:auto;margin:24px 0;border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--surface)}
+.table-scroll:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.6;text-align:left}
+th{background:var(--surface-3);color:var(--text);font-weight:650}
+thead th{position:sticky;top:0}
+th,td{padding:12px 16px;vertical-align:top;border-bottom:1px solid var(--line)}
+td{color:var(--muted)}
+td:first-child{color:var(--text)}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even){background:#ffffff04}
+tbody tr:hover{background:#ffffff08}
+.production-flow{display:flex;flex-wrap:wrap;gap:8px;padding:0!important;list-style:none}
+.production-flow li{margin:0;padding:8px 14px!important;border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);border-radius:var(--pill);background:color-mix(in srgb,var(--accent) 9%,transparent);color:var(--accent);font-size:14px}
+.back-index{display:inline-block;margin-top:20px;font-size:13px;color:var(--muted)}
+.back-index:hover{color:var(--accent)}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;padding-right:10px;color:var(--text);font-size:17px;font-weight:550}
+summary:hover{color:var(--accent)}
+summary::marker{color:var(--accent)}
+summary:focus-visible{outline:2px solid var(--accent);outline-offset:6px}
+details p{padding-left:20px}
+@media(max-width:1050px){.wiki-layout{grid-template-columns:230px minmax(0,1fr)}th,td{padding:11px}}
+@media(max-width:760px){
+  .wiki-heading{grid-template-columns:1fr;gap:24px;padding-top:30px}
+  .wiki-heading>img,.wiki-heading figure{max-width:540px}
+  .wiki-layout{grid-template-columns:1fr;gap:30px;padding-top:26px}
+  .wiki-sidebar{position:static;max-height:none;overflow:visible;padding:0 0 24px;border-bottom:1px solid var(--line)}
+  .wiki-sidebar nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 12px}
+  .wiki-sidebar nav a span{display:none}
+  .wiki-section{margin-bottom:32px;padding-bottom:32px}
+  .wiki-section h2{font-size:28px}
+  .wiki-heading .eyebrow{font-size:11px}
+  .wiki-note,.tip{padding:16px}
+  table{min-width:440px}
+}
 
-/* Klötzchentraum-Wiki: nur .kt-Regeln */
-.kt-wiki{--accent:#f5c84b}.kt-wiki .wiki-note,.kt-wiki .tip{background:#221e14}.kt-wiki th{background:#2b2618}.kt-wiki .wiki-sidebar nav a span{color:#a99a6d}.kt-wiki .wiki-sidebar nav a:hover{background:#f5c84b0d}.kt-wiki .kurz{border-left:3px solid var(--accent);background:#221e14;padding:14px 18px;color:var(--text);margin:0 0 24px}.kt-wiki code{font-size:13px;overflow-wrap:anywhere}
-.kt-wiki .kt-logo{width:min(340px,100%);height:auto;border:0;border-radius:0;margin:0 0 22px}.kt-note-link{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
-.kt-figure{margin:24px 0}.kt-figure img{height:auto;border:1px solid var(--line);border-radius:4px}.kt-figure figcaption,.kt-reel figcaption{font-size:13px;line-height:1.5;color:var(--muted);margin-top:8px}.kt-figure-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:0 16px}
-.kt-sub{display:block;font-size:13px;font-weight:400;color:var(--muted);margin-top:2px;padding-left:18px}.kt-wiki .kt-unlock{margin:0 0 6px;font-size:14px}.kt-wiki .kt-story>p{margin:12px 0 0;padding-left:20px}
-.kt-facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin:12px 0 0;padding-left:20px;font-size:15px;line-height:1.6}.kt-facts dt{color:var(--text);font-weight:600}.kt-facts dd{margin:0;color:var(--muted);min-width:0}.kt-wiki .kt-tasks{margin:0;padding-left:18px}.kt-wiki .kt-tasks li{margin:0 0 3px;padding-left:2px}
-.kt-wiki .kt-swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(150px,100%),1fr));gap:6px 14px;list-style:none;padding:0;margin:14px 0 0}.kt-wiki .kt-swatches li{display:flex;align-items:center;gap:9px;margin:0;padding:0;font-size:14px}.kt-swatch{flex:none;width:18px;height:18px;border:1px solid #ffffff40;border-radius:3px}
-.kt-reel{max-width:300px;margin:28px 0}.kt-reel video{display:block;width:100%;height:auto;background:#000;border:1px solid var(--line);border-radius:4px}
+/* Klötzchentraum-Wiki */
+.kt-wiki code{font-size:13px;overflow-wrap:anywhere}
+.kt-wiki .kurz{margin:0 0 24px;padding:14px 18px;border-left:3px solid var(--accent);background:color-mix(in srgb,var(--accent) 8%,var(--surface));color:var(--text)}
+.kt-wiki .kt-logo{width:min(340px,100%);height:auto;margin:0 0 22px;border:0;border-radius:0;box-shadow:none}
+.kt-note-link{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.kt-figure{margin:24px 0}
+.kt-figure img{height:auto;border:1px solid var(--line);border-radius:var(--radius-sm)}
+.kt-figure figcaption,.kt-reel figcaption{margin-top:8px;font-size:13px;line-height:1.5;color:var(--muted)}
+.kt-figure-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:0 16px}
+.kt-sub{display:block;margin-top:2px;padding-left:18px;font-size:13px;font-weight:400;color:var(--muted)}
+.kt-wiki .kt-unlock{margin:0 0 6px;font-size:14px}
+.kt-wiki .kt-story>p{margin:12px 0 0;padding-left:20px}
+.kt-facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin:12px 0 0;padding-left:20px;font-size:15px;line-height:1.6}
+.kt-facts dt{font-weight:650;color:var(--text)}
+.kt-facts dd{min-width:0;margin:0;color:var(--muted)}
+.kt-wiki .kt-tasks{margin:0;padding-left:18px}
+.kt-wiki .kt-tasks li{margin:0 0 3px;padding-left:2px}
+.kt-wiki .kt-swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(150px,100%),1fr));gap:6px 14px;margin:14px 0 0;padding:0;list-style:none}
+.kt-wiki .kt-swatches li{display:flex;align-items:center;gap:9px;margin:0;padding:0;font-size:14px}
+.kt-swatch{flex:none;width:18px;height:18px;border:1px solid #ffffff40;border-radius:4px}
+.kt-reel{max-width:300px;margin:28px 0}
+.kt-reel video{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:var(--radius-sm);background:#000}
 
-
-/* 05.11.2026: Verdict- und Glückauf-Wiki */
-.wiki-heading>div>p.vg-status{max-width:580px;margin:22px 0;padding:14px 18px;border-left:3px solid var(--accent);background:#1b2417;color:var(--text);font-size:16px;line-height:1.6}
-.vg-status strong{color:var(--accent);font-weight:650}
+/* Verdict- und Glückauf-Wiki */
+.wiki-heading>div>p.vg-status{max-width:580px;margin:22px 0;padding:14px 18px;border:1px solid color-mix(in srgb,var(--accent) 25%,transparent);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;background:color-mix(in srgb,var(--accent) 8%,var(--surface));color:var(--text);font-size:16px;line-height:1.6}
+.vg-status strong{font-weight:650;color:var(--accent)}
 .vg-hero{min-width:0}
-.vg-hero-portrait img{width:auto;max-width:100%;max-height:520px;margin-inline:auto;border:0}
+.vg-hero-portrait img{width:auto;max-width:100%;max-height:520px;margin-inline:auto}
 .vg-caption{display:block;margin-top:10px;font-size:13px;line-height:1.5;color:var(--muted)}
 .wiki-section p.vg-caption{margin:10px 0 0;font-size:13px;line-height:1.5}
-.vg-tag{display:inline-block;margin-right:6px;padding:2px 7px;border:1px solid var(--line);border-radius:3px;font-size:11px;font-weight:650;letter-spacing:.06em;color:var(--accent);white-space:nowrap}
-.wiki-section p.vg-kurz{margin:0 0 22px;padding:14px 18px;border-left:3px solid var(--accent);background:#1b2417;color:#dce5d3;line-height:1.65}
+.vg-tag{display:inline-block;margin-right:6px;padding:2px 9px;border:1px solid var(--line-2);border-radius:var(--pill);font-size:11px;font-weight:650;letter-spacing:.06em;color:var(--accent);white-space:nowrap}
+.wiki-section p.vg-kurz{margin:0 0 22px;padding:14px 18px;border-left:3px solid var(--accent);background:color-mix(in srgb,var(--accent) 8%,var(--surface));color:#e3e6dc;line-height:1.65}
 .vg-figure{margin:26px 0}
-.vg-figure img{height:auto;object-fit:contain;border:1px solid var(--line);border-radius:4px}
-.vg-cast{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:24px 0}
-.vg-card{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;align-items:start;padding:16px;border:1px solid var(--line);border-radius:4px}
-.vg-card img{height:auto;object-fit:contain}
+.vg-figure img{height:auto;object-fit:contain;border:1px solid var(--line);border-radius:var(--radius-sm)}
+.vg-cast{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0}
+.vg-card{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;align-items:start;padding:16px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(180deg,var(--surface-2),var(--surface))}
+.vg-card img{height:auto;object-fit:contain;border-radius:10px}
 .wiki-section .vg-card h3{margin:0 0 2px;font-size:19px}
 .wiki-section .vg-card p{margin:6px 0;font-size:15px;line-height:1.6}
 .wiki-section p.vg-role{margin:0 0 8px;font-size:13px;color:var(--accent)}
 .vg-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:560px}
 .vg-pair .vg-figure img{border:0}
 .vg-state{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0}
-.vg-state>div{min-width:0;padding:16px 20px;border:1px solid var(--line);border-radius:4px}
+.vg-state>div{min-width:0;padding:16px 20px;border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--surface)}
 .wiki-section .vg-state h3{margin:0 0 8px;font-size:16px;color:var(--accent)}
 .wiki-section .vg-state ul{margin:0}
 .wiki-section .vg-state li{margin:8px 0;font-size:15px;line-height:1.55}
-.vg-built,.vg-plan{display:inline-block;padding:1px 7px;border-radius:3px;font-size:12px;font-weight:600;white-space:nowrap}
-.vg-built{background:var(--accent);color:#17210e}
-.vg-plan{border:1px solid var(--line);color:var(--text)}
-@media(max-width:760px){.vg-cast,.vg-state{grid-template-columns:1fr}
-.vg-card{grid-template-columns:88px minmax(0,1fr);gap:12px;padding:12px}
-.vg-hero-portrait img{max-height:420px}
-}
+.vg-built,.vg-plan{display:inline-block;padding:1px 9px;border-radius:var(--pill);font-size:12px;font-weight:650;white-space:nowrap}
+.vg-built{background:var(--accent);color:var(--accent-ink)}
+.vg-plan{border:1px solid var(--line-2);color:var(--text)}
+@media(max-width:760px){.vg-cast,.vg-state{grid-template-columns:1fr}.vg-card{grid-template-columns:88px minmax(0,1fr);gap:12px;padding:12px}.vg-hero-portrait img{max-height:420px}}
 
-.wog-toc-gruppe{margin:16px 0 4px;font-size:12px;font-weight:650;letter-spacing:.08em;line-height:1.5;color:var(--accent)}
+/* World-of-Gems-Wiki: Gruppen im Inhaltsverzeichnis */
+.wog-toc-gruppe{margin:16px 0 4px;font-size:12px;font-weight:700;letter-spacing:.08em;line-height:1.5;color:var(--accent)}
 .wog-toc-gruppe:first-child{margin-top:0}
-@media(max-width:760px){.wog-toc-gruppe{grid-column:1/-1}
-}
+@media(max-width:760px){.wog-toc-gruppe{grid-column:1/-1}}
