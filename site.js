@@ -1,6 +1,12 @@
-/* Handy-Menü: Knopf „Menü“ öffnet und schließt die Hauptnavigation. Ohne JavaScript bleibt das Menü als Leiste sichtbar. */
+/* Handy-Menü und Unterleiste: Knopf „Menü“ öffnet und schließt die Hauptnavigation. Ohne JavaScript bleibt das Menü als Leiste sichtbar. */
 (function () {
   "use strict";
+  // Unterleiste je Spiel: aktiven Reiter am Handy in den sichtbaren Bereich schieben
+  var reiter = document.querySelector(".sub-nav nav a[aria-current]"), leiste = reiter && reiter.closest(".wrap");
+  if (leiste && leiste.scrollWidth > leiste.clientWidth) {
+    var r = reiter.getBoundingClientRect(), l = leiste.getBoundingClientRect();
+    if (r.right > l.right - 24) leiste.scrollLeft += r.right - l.right + 40;
+  }
   var kopf = document.querySelector(".site-header"), knopf = kopf && kopf.querySelector(".menu-btn"), menue = document.getElementById("hauptmenue");
   if (!kopf || !knopf || !menue) return;
   function setze(offen, fokus) {
